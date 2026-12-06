@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=5c0bafca-47ce-48ea-b620-1916d0561f6f
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arabisch &amp; Koran lernen mit Mohamed Mohy – Einzelunterricht online</title>
+<meta name="description" content="Arabisch lesen und schreiben sowie Koranrezitation mit Tajweed lernen – Einzelunterricht online mit einem arabischen Muttersprachler, erklärt auf Deutsch.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#152a22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23152a22'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='26' fill='%23c3a15a' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#152a22; --ink-2:#20493a; --cream:#f8f4ea; --cream-2:#fffdf7;
+  --gold:#c3a15a; --muted:#5d6b64; --line:rgba(21,42,34,.13);
+  --wa:#1d6b46; --radius:18px; --max:1060px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-size:17px;line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  font-weight:600;line-height:1.16;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(1.85rem,6vw,3.1rem)}
+h2{font-size:clamp(1.45rem,4.4vw,2.1rem)}
+h3{font-size:1.12rem}
+p{margin:0}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+html[dir=rtl] body{font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,sans-serif;line-height:1.9}
+html[dir=rtl] .eyebrow{letter-spacing:0}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{letter-spacing:0;line-height:1.35}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:20;background:rgba(248,244,234,.9);
+  backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:14px;min-height:64px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:1 1 auto;min-width:0}
+.mono{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:var(--ink);
+  color:var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-size:.95rem;letter-spacing:.04em}
+.brand-txt{display:flex;flex-direction:column;min-width:0}
+.brand-name{font-weight:700;font-size:.98rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-sub{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.nav{display:none}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--cream-2)}
+.lang button{border:0;background:none;font:inherit;font-size:.78rem;font-weight:700;letter-spacing:.04em;
+  color:var(--muted);padding:5px 9px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#f8f4ea}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#f3efe2;
+  background:linear-gradient(165deg,#102a20 0%,#1d4736 55%,#12302a 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(circle at 18% 12%,rgba(195,161,90,.22),transparent 42%),
+                   radial-gradient(circle at 88% 78%,rgba(195,161,90,.14),transparent 46%)}
+.hero-in{position:relative;z-index:1;padding-top:52px;padding-bottom:56px;display:grid;gap:26px}
+.hero h1{color:#fbf7ec;max-width:19ch}
+.hero-lead{max-width:56ch;color:#d9e2d8;font-size:1.02rem}
+.hero .eyebrow{color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{font-size:.8rem;padding:6px 12px;border-radius:999px;border:1px solid rgba(243,239,226,.28);
+  color:#eee8d7;background:rgba(255,255,255,.05)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+  font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid transparent;
+  transition:transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-wa{background:#f3efe2;color:#123024;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.btn-wa:hover{box-shadow:0 10px 28px rgba(0,0,0,.3)}
+.btn-ghost{border-color:rgba(243,239,226,.4);color:#f3efe2}
+.btn svg{width:20px;height:20px;flex:0 0 20px}
+
+/* sections */
+section{padding:56px 0}
+.section-head{display:grid;gap:10px;margin-bottom:26px;max-width:62ch}
+.section-head p{color:var(--muted)}
+.grid{display:grid;gap:16px}
+.card{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{margin-bottom:8px}
+.card p{color:#3d4f47;font-size:.97rem}
+.card .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:rgba(195,161,90,.16);color:#8a6d27;font-weight:700;font-size:.9rem;margin-bottom:12px}
+.tint{background:#f2ecdc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.note{margin-top:18px;font-size:.9rem;color:var(--muted);max-width:64ch}
+.two{display:grid;gap:26px}
+.about-card{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.about-card .mono{width:56px;height:56px;flex-basis:56px;font-size:1.15rem;margin-bottom:16px}
+.about-card p+p{margin-top:12px}
+.facts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.facts li{font-size:.92rem;color:#3d4f47;padding-left:22px;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;
+  border:2px solid var(--gold);transform:rotate(45deg)}
+html[dir=rtl] .facts li{padding-left:0;padding-right:22px}
+html[dir=rtl] .facts li::before{left:auto;right:0}
+
+/* faq */
+details{background:var(--cream-2);border:1px solid var(--line);border-radius:14px;padding:0}
+details+details{margin-top:10px}
+summary{cursor:pointer;padding:16px 18px;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-weight:400;font-size:1.35rem;line-height:1}
+details[open] summary::after{content:"–"}
+details .answer{padding:0 18px 18px;color:#3d4f47;font-size:.96rem}
+
+/* contact */
+.contact{background:var(--ink);color:#f3efe2;padding:56px 0}
+.contact h2{color:#fbf7ec}
+.contact p{color:#d5ded4;max-width:52ch}
+.contact .btn-wa{margin-top:22px}
+.phone{margin-top:14px;font-size:.92rem;color:#b9c7bd;letter-spacing:.04em}
+.phone b{color:#f3efe2;font-weight:600;letter-spacing:.02em}
+footer{background:#0f2119;color:#9fb0a5;font-size:.85rem;padding:26px 0}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+footer a{color:#cdd8cf;text-decoration:none}
+
+/* netlify badge safety */
+#netlify-badge,.netlify-badge,#nl-badge-frame,[id^="nl-badge"],iframe[src*="netlify"]{display:none!important}
+
+@media (min-width:760px){
+  .nav{display:flex;gap:22px;font-size:.9rem}
+  .nav a{text-decoration:none;color:#3d4f47}
+  .nav a:hover{color:var(--ink)}
+  .hero-in{padding-top:76px;padding-bottom:80px}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .two{grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
+  section{padding:72px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Mohamed Mohy">
+      <span class="mono" aria-hidden="true">MM</span>
+      <span class="brand-txt">
+        <span class="brand-name">Mohamed Mohy</span>
+        <span class="brand-sub" data-i18n="brand.sub">Arabisch &amp; Tajweed</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#unterricht" data-i18n="nav.learn">Unterricht</a>
+      <a href="#methode" data-i18n="nav.method">Methode</a>
+      <a href="#ablauf" data-i18n="nav.lessons">Ablauf</a>
+      <a href="#ueber-mich" data-i18n="nav.about">Über mich</a>
+      <a href="#faq" data-i18n="nav.faq">Fragen</a>
+      <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Sprache / Language">
+      <button type="button" data-lang="de" aria-pressed="true">DE</button>
+      <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-in">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Online-Einzelunterricht</p>
+    <h1 data-i18n="hero.h1">Arabisch und den Koran lesen lernen – Schritt für Schritt</h1>
+    <p class="hero-lead" data-i18n="hero.lead">Ich bin arabischer Muttersprachler und unterrichte Arabisch und Koranrezitation online, eins zu eins. Ich erkläre auf Deutsch, damit Sie vom ersten Tag an folgen können – auch wenn Sie bei null anfangen.</p>
+    <ul class="chips">
+      <li data-i18n="chip.1">Muttersprachler Arabisch</li>
+      <li data-i18n="chip.2">Tajweed-Zertifikate (DKW)</li>
+      <li data-i18n="chip.3">Deutsch B2</li>
+    </ul>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/201555933869?text=Hallo+Mohamed%2C+ich+habe+Ihre+Website+gesehen+und+interessiere+mich+f%C3%BCr+Arabisch-+und+Koranunterricht.+Wann+h%C3%A4tten+Sie+Zeit+f%C3%BCr+eine+erste+Stunde%3F" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.19-.31a8.16 8.16 0 0 1-1.25-4.35c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.2-8.26 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.68 4.25 3.76.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+        <span data-i18n="cta.wa">Auf WhatsApp schreiben</span>
+      </a>
+      <a class="btn btn-ghost" href="#methode" data-i18n="cta.more">So arbeite ich</a>
+    </div>
+  </div>
+</section>
+
+<section id="unterricht">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="learn.eyebrow">Unterricht</p>
+      <h2 data-i18n="learn.h2">Was Sie bei mir lernen</h2>
+      <p data-i18n="learn.p">Zwei Wege, die sich gut ergänzen: die arabische Schrift lesen und schreiben lernen, und den Koran mit Tajweed rezitieren.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3 data-i18n="l1.t">Arabisch lesen und schreiben von null</h3>
+        <p data-i18n="l1.p">Wir beginnen bei den Buchstaben und den Vokalzeichen und arbeiten uns bis zum eigenen Satz vor. Lesen steht am Anfang, Schreiben kommt Schritt für Schritt dazu.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="l2.t">Koranrezitation mit Tajweed</h3>
+        <p data-i18n="l2.p">Wir arbeiten an der richtigen Aussprache und an den Tajweed-Regeln, Vers für Vers und in Ihrem Tempo. Auch wenn Sie schon lesen können, aber unsicher klingen.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="l3.t">Eins zu eins, verständlich erklärt</h3>
+        <p data-i18n="l3.p">Jede Stunde ist Einzelunterricht. Ich erkläre auf Deutsch (ich spreche Deutsch auf B2-Niveau) – und wir bauen Arabisch Schritt für Schritt auf.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="methode" class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="method.eyebrow">Meine Methode</p>
+      <h2 data-i18n="method.h2">Erst die Vokalzeichen, dann die Buchstaben, dann die Punkte</h2>
+      <p data-i18n="method.p">Viele Kurse beginnen mit dem Alphabet. Ich beginne dort, wo das Lesen wirklich anfängt: bei den Zeichen, die den Buchstaben ihren Klang geben. Das ist mein eigener Weg für Anfänger.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="num" aria-hidden="true">1</span>
+        <h3 data-i18n="m1.t">Die Vokalzeichen</h3>
+        <p data-i18n="m1.p">Fatha, Kasra und Damma zuerst. Sie lernen, wie ein Buchstabe klingt, bevor Sie ihn schreiben – das nimmt am Anfang viel Verwirrung heraus.</p>
+      </article>
+      <article class="card">
+        <span class="num" aria-hidden="true">2</span>
+        <h3 data-i18n="m2.t">Die Buchstaben</h3>
+        <p data-i18n="m2.p">Dann kommen die Buchstaben mit Namen und Laut dazu, mit viel Wiederholung und kurzen Leseübungen, bis sie sicher sitzen.</p>
+      </article>
+      <article class="card">
+        <span class="num" aria-hidden="true">3</span>
+        <h3 data-i18n="m3.t">Die Punkte</h3>
+        <p data-i18n="m3.p">Zum Schluss die Punkte, die ähnliche Buchstaben unterscheiden – ب ت ث oder ج ح خ. Danach verwechselt man sie nicht mehr.</p>
+      </article>
+    </div>
+    <p class="note" data-i18n="method.note">Das ist mein eigener Weg für Anfänger und nicht der einzige, der funktioniert. Er passt gut zu Lernenden, die schnell sicher lesen wollen und am Anfang wenig Zeit haben.</p>
+  </div>
+</section>
+
+<section id="ablauf">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="lessons.eyebrow">Ablauf</p>
+      <h2 data-i18n="lessons.h2">Wie die Stunden laufen</h2>
+      <p data-i18n="lessons.p">Alles online, alles im Einzelunterricht. Sie brauchen kein Vorwissen und keine bestimmte Ausrüstung.</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3 data-i18n="w1.t">Online, eins zu eins</h3>
+        <p data-i18n="w1.p">Wir treffen uns per Zoom oder Google Meet. Ein Handy oder Laptop und eine stabile Internetverbindung genügen.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="w2.t">Ihr Tempo, Ihr Stand</h3>
+        <p data-i18n="w2.p">Wir beginnen dort, wo Sie stehen – ob Sie zum ersten Mal arabische Schrift sehen oder schon lesen können und die Aussprache verbessern wollen.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="w3.t">Übungen zwischen den Stunden</h3>
+        <p data-i18n="w3.p">Nach jeder Stunde bekommen Sie kurze Übungen. Zehn Minuten am Tag bringen am Anfang mehr als eine lange Sitzung pro Woche.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="w4.t">Termine direkt abgesprochen</h3>
+        <p data-i18n="w4.p">Wir finden die Zeiten zusammen. Sagen Sie mir einfach, wann es bei Ihnen passt – auch wenn Sie in einer anderen Zeitzone leben.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ueber-mich" class="tint">
+  <div class="wrap two">
+    <div class="about-card">
+      <span class="mono" aria-hidden="true">MM</span>
+      <h2 data-i18n="about.h2">Über mich</h2>
+      <p data-i18n="about.p1">Ich heiße Mohamed Mohy, bin Araber und Muttersprachler und lebe in Kairo, Ägypten. Ich habe Tadschwid-Zertifikate (DKW).</p>
+      <p data-i18n="about.p2">Ich lerne selbst seit mehreren Jahren Deutsch und weiß deshalb, wie es sich anfühlt, eine fremde Schrift von Grund auf zu lernen: die Zeichen, die Aussprache, die Unsicherheit beim ersten Lesen. Genau da hole ich meine Schüler ab.</p>
+      <p data-i18n="about.p3">Ich unterrichte Kinder und Erwachsene, Anfänger und Wiedereinsteiger, und richte mich nach dem Ziel, das Sie mitbringen.</p>
+      <ul class="facts">
+        <li data-i18n="fact.1">Muttersprachler Arabisch, aufgewachsen in Ägypten</li>
+        <li data-i18n="fact.2">Ich habe Tadschwid-Zertifikate (DKW).</li>
+        <li data-i18n="fact.3">Deutsch auf B2-Niveau</li>
+        <li data-i18n="fact.4">Unterricht online, eins zu eins, für Kinder und Erwachsene</li>
+      </ul>
+    </div>
+    <div>
+      <div class="section-head" style="margin-bottom:14px">
+        <p class="eyebrow" data-i18n="forwhom.eyebrow">Für wen</p>
+        <h2 data-i18n="forwhom.h2">Passt das zu Ihnen?</h2>
+      </div>
+      <div class="grid">
+        <article class="card"><p data-i18n="fw.1">Sie leben im deutschsprachigen Raum und möchten Arabisch oder den Koran lesen lernen – oder Ihre Kinder sollen es lernen.</p></article>
+        <article class="card"><p data-i18n="fw.2">Sie können schon lesen, möchten aber die Aussprache und die Tajweed-Regeln sauber lernen.</p></article>
+        <article class="card"><p data-i18n="fw.3">Sie haben wenig Zeit und wollen lieber kurze, regelmäßige Einheiten als einen großen Kurs.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="faq.eyebrow">Häufige Fragen</p>
+      <h2 data-i18n="faq.h2">Fragen, die oft kommen</h2>
+    </div>
+    <details open>
+      <summary data-i18n="q1">Brauche ich Vorkenntnisse?</summary>
+      <p class="answer" data-i18n="a1">Nein. Wir können bei null anfangen: mit den Vokalzeichen und den ersten Buchstaben. Wenn Sie schon etwas können, steigen wir dort ein, wo Sie stehen.</p>
+    </details>
+    <details>
+      <summary data-i18n="q2">Wie läuft die erste Stunde ab?</summary>
+      <p class="answer" data-i18n="a2">Wir sprechen kurz über Ihr Ziel und Ihren Stand und beginnen dann mit dem ersten Schritt. Danach sehen Sie schon, ob mein Weg zu Ihnen passt.</p>
+    </details>
+    <details>
+      <summary data-i18n="q3">In welcher Sprache unterrichten Sie?</summary>
+      <p class="answer" data-i18n="a3">Ich erkläre auf Deutsch – ich spreche Deutsch auf B2-Niveau. Arabisch bauen wir Schritt für Schritt auf.</p>
+    </details>
+    <details>
+      <summary data-i18n="q4">Unterrichten Sie auch Kinder?</summary>
+      <p class="answer" data-i18n="a4">Ja, Kinder und Erwachsene. Bei Kindern arbeite ich mit kurzen Einheiten und viel Wiederholung, damit es nicht zu viel auf einmal wird.</p>
+    </details>
+    <details>
+      <summary data-i18n="q5">Was kostet der Unterricht?</summary>
+      <p class="answer" data-i18n="a5">Die Preise besprechen wir direkt per WhatsApp. Schreiben Sie mir kurz, was Sie lernen möchten – dann bekommen Sie eine persönliche Antwort.</p>
+    </details>
+    <details>
+      <summary data-i18n="q6">Wie oft sollte ich lernen?</summary>
+      <p class="answer" data-i18n="a6">Das entscheiden wir zusammen. Am Anfang sind kurze, regelmäßige Stunden meist wirksamer als lange Pausen dazwischen.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="contact.eyebrow">Kontakt</p>
+    <h2 data-i18n="contact.h2">Schreiben Sie mir auf WhatsApp</h2>
+    <p data-i18n="contact.p">Der schnellste Weg: eine kurze Nachricht. Sagen Sie mir, was Sie lernen möchten und wann Sie Zeit haben – ich antworte Ihnen persönlich.</p>
+    <a class="btn btn-wa" href="https://wa.me/201555933869?text=Hallo+Mohamed%2C+ich+habe+Ihre+Website+gesehen+und+interessiere+mich+f%C3%BCr+Arabisch-+und+Koranunterricht.+Wann+h%C3%A4tten+Sie+Zeit+f%C3%BCr+eine+erste+Stunde%3F" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.19-.31a8.16 8.16 0 0 1-1.25-4.35c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.2-8.26 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.68 4.25 3.76.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+      <span data-i18n="contact.cta">WhatsApp öffnen</span>
+    </a>
+    <p class="phone"><span data-i18n="contact.numlabel">WhatsApp-Nummer</span>: <b dir="ltr">+20 155 5933 869</b></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <span data-i18n="footer.left">© 2026 Mohamed Mohy · Arabisch- und Koranunterricht online</span>
+    <a href="#top" data-i18n="footer.top">Nach oben</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nodes = document.querySelectorAll('[data-i18n]');
+  var DE = {};
+  nodes.forEach(function(el){ DE[el.getAttribute('data-i18n')] = el.textContent; });
+  var TITLE_DE = document.title;
+  var DESC_DE = document.querySelector('meta[name="description"]').content;
+
+  var AR = {
+    'brand.sub':'العربية والتجويد',
+    'nav.learn':'الدروس','nav.method':'طريقتي','nav.lessons':'كيف تسير الحصة','nav.about':'عني','nav.faq':'أسئلة','nav.contact':'تواصل',
+    'hero.eyebrow':'دروس فردية عبر الإنترنت',
+    'hero.h1':'تعلّم قراءة العربية والقرآن خطوة بخطوة',
+    'hero.lead':'أنا متحدث أصلي بالعربية، وأدرّس العربية وتلاوة القرآن عبر الإنترنت، درسًا فرديًا. أشرح بالألمانية حتى تستطيع المتابعة من اليوم الأول، ولو كنت تبدأ من الصفر.',
+    'chip.1':'متحدث أصلي بالعربية','chip.2':'شهادات تجويد (DKW)','chip.3':'الألمانية بمستوى B2',
+    'cta.wa':'راسلني على واتساب','cta.more':'كيف أعمل',
+    'learn.eyebrow':'الدروس','learn.h2':'ماذا تتعلم معي',
+    'learn.p':'طريقان يكمّل أحدهما الآخر: تعلّم قراءة الكتابة العربية وكتابتها، وتلاوة القرآن بالتجويد.',
+    'l1.t':'قراءة العربية وكتابتها من الصفر',
+    'l1.p':'نبدأ بالحروف والحركات، ونتقدّم حتى تكتب جملتك بنفسك. القراءة أولًا، والكتابة تأتي خطوة بخطوة.',
+    'l2.t':'تلاوة القرآن بالتجويد',
+    'l2.p':'نعمل على النطق الصحيح وأحكام التجويد، آيةً آية، وبالسرعة التي تناسبك. حتى لو كنت تقرأ بالفعل لكن نطقك غير مطمئن.',
+    'l3.t':'درس فردي بشرح مفهوم',
+    'l3.p':'كل حصة درس فردي. أشرح بالألمانية (مستواي B2)، ونبني العربية خطوة بخطوة.',
+    'method.eyebrow':'طريقتي','method.h2':'أولًا الحركات، ثم الحروف، ثم النقط',
+    'method.p':'كثير من الدورات تبدأ بالأبجدية. أنا أبدأ من حيث تبدأ القراءة فعلًا: بالعلامات التي تمنح الحرف صوته. هذا طريقي الخاص للمبتدئين.',
+    'm1.t':'الحركات','m1.p':'الفتحة والكسرة والضمة أولًا. تتعلّم كيف يُنطق الحرف قبل أن تكتبه، وهذا يزيل كثيرًا من الالتباس في البداية.',
+    'm2.t':'الحروف','m2.p':'ثم تأتي الحروف بأسمائها وأصواتها، مع تكرار كثير وتمارين قراءة قصيرة حتى تثبت.',
+    'm3.t':'النقط','m3.p':'وفي النهاية النقط التي تفرّق بين الحروف المتشابهة: ب ت ث أو ج ح خ. بعدها لن تختلط عليك.',
+    'method.note':'هذا طريقي الخاص للمبتدئين، وليس الطريق الوحيد الناجح. يناسب من يريد أن يقرأ بثقة بسرعة، ومن وقته محدود في البداية.',
+    'lessons.eyebrow':'كيف تسير الحصة','lessons.h2':'كيف تسير الدروس',
+    'lessons.p':'كل شيء عبر الإنترنت، وكل شيء فردي. لا تحتاج معرفة سابقة ولا أجهزة خاصة.',
+    'w1.t':'عبر الإنترنت، فرديًا','w1.p':'نتقابل على Zoom أو Google Meet. يكفيك هاتف أو لابتوب واتصال إنترنت ثابت.',
+    'w2.t':'سرعتك ومستواك','w2.p':'نبدأ من حيث أنت: سواء كانت هذه أول مرة ترى فيها الحروف العربية، أو تقرأ بالفعل وتريد تحسين النطق.',
+    'w3.t':'تمارين بين الحصص','w3.p':'بعد كل حصة تحصل على تمارين قصيرة. عشر دقائق يوميًا أفضل في البداية من جلسة طويلة في الأسبوع.',
+    'w4.t':'المواعيد بالاتفاق المباشر','w4.p':'نختار الأوقات معًا. قل لي متى يناسبك، ولو كنت في منطقة زمنية أخرى.',
+    'about.h2':'عني',
+    'about.p1':'اسمي محمد محي، عربي ومتحدث أصلي، وأعيش في القاهرة بمصر. لدي شهادات في التجويد (DKW).',
+    'about.p2':'أتعلم الألمانية منذ عدة سنوات، وأعرف كيف يكون تعلّم كتابة جديدة من الصفر: الحروف، والنطق، والتردد في القراءة الأولى. من هنا أبدأ مع طلابي.',
+    'about.p3':'أدرّس الأطفال والكبار، المبتدئين ومن يريد العودة من جديد، وأسير حسب هدفك.',
+    'fact.1':'متحدث أصلي بالعربية، نشأت في مصر','fact.2':'لدي شهادات في التجويد (DKW).',
+    'fact.3':'الألمانية بمستوى B2','fact.4':'دروس فردية عبر الإنترنت للأطفال والكبار',
+    'forwhom.eyebrow':'لمن؟','forwhom.h2':'هل هذا مناسب لك؟',
+    'fw.1':'تعيش في بلد ناطق بالألمانية وتريد تعلّم العربية أو قراءة القرآن، أو تريد ذلك لأولادك.',
+    'fw.2':'تقرأ بالفعل، لكنك تريد تعلّم النطق وأحكام التجويد بشكل صحيح.',
+    'fw.3':'وقتك محدود، وتفضّل حصصًا قصيرة منتظمة على دورة طويلة.',
+    'faq.eyebrow':'أسئلة متكررة','faq.h2':'أسئلة تأتيني كثيرًا',
+    'q1':'هل أحتاج معرفة سابقة؟','a1':'لا. نبدأ من الصفر: بالحركات وأول الحروف. وإن كنت تعرف شيئًا، نبدأ من حيث أنت.',
+    'q2':'كيف تكون الحصة الأولى؟','a2':'نتكلم قليلًا عن هدفك ومستواك، ثم نبدأ بالخطوة الأولى. بعدها ترى إن كانت طريقتي تناسبك.',
+    'q3':'بأي لغة تدرّس؟','a3':'أشرح بالألمانية (مستواي B2). والعربية نبنيها خطوة بخطوة.',
+    'q4':'هل تدرّس الأطفال أيضًا؟','a4':'نعم، الأطفال والكبار. مع الأطفال أعمل بحصص قصيرة وتكرار كثير، حتى لا يكون الحمل كبيرًا.',
+    'q5':'كم سعر الدرس؟','a5':'نتكلم في السعر مباشرة على واتساب. اكتب لي ما تريد تعلّمه، وسيصلك رد شخصي.',
+    'q6':'كم مرة أحتاج أن أتعلم؟','a6':'نقرّر ذلك معًا. في البداية تكون الحصص القصيرة المنتظمة أنفع من فترات طويلة متقطعة.',
+    'contact.eyebrow':'تواصل','contact.h2':'راسلني على واتساب',
+    'contact.p':'أسرع طريق: رسالة قصيرة. قل لي ماذا تريد أن تتعلم ومتى يناسبك وقتك، وسأرد عليك بنفسي.',
+    'contact.cta':'افتح واتساب','contact.numlabel':'رقم واتساب',
+    'footer.left':'© 2026 محمد محي · دروس العربية والقرآن عبر الإنترنت','footer.top':'إلى الأعلى'
+  };
+  var TITLE_AR = 'تعلّم العربية والقرآن مع محمد محي — دروس فردية عبر الإنترنت';
+  var DESC_AR = 'تعلّم قراءة العربية وكتابتها وتلاوة القرآن بالتجويد: دروس فردية عبر الإنترنت مع متحدث أصلي بالعربية، بشرح ألماني.';
+
+  var EN = {
+    'brand.sub':'Arabic & Tajweed',
+    'nav.learn':'Lessons','nav.method':'Method','nav.lessons':'How it works','nav.about':'About','nav.faq':'FAQ','nav.contact':'Contact',
+    'hero.eyebrow':'Online one-to-one lessons',
+    'hero.h1':'Learn to read Arabic and the Quran, step by step',
+    'hero.lead':'I am a native Arabic speaker and I teach Arabic and Quran recitation online, one to one. I explain in German so you can follow from the first lesson, even if you are starting from zero.',
+    'chip.1':'Native Arabic speaker','chip.2':'Tajweed certificates (DKW)','chip.3':'German at B2',
+    'cta.wa':'Message me on WhatsApp','cta.more':'How I teach',
+    'learn.eyebrow':'Lessons','learn.h2':'What you learn with me',
+    'learn.p':'Two paths that work well together: learning to read and write Arabic script, and reciting the Quran with Tajweed.',
+    'l1.t':'Arabic reading and writing from zero',
+    'l1.p':'We start with the letters and the vowel marks and work up to your own sentence. Reading comes first; writing joins in step by step.',
+    'l2.t':'Quran recitation with Tajweed',
+    'l2.p':'We work on correct pronunciation and the Tajweed rules, verse by verse, at your pace. Also if you can already read but are unsure how you sound.',
+    'l3.t':'One to one, clearly explained',
+    'l3.p':'Every lesson is one to one. I explain in German (I speak German at B2 level), and we build Arabic up step by step.',
+    'method.eyebrow':'My method','method.h2':'First the vowel marks, then the letters, then the dots',
+    'method.p':'Many courses start with the alphabet. I start where reading actually begins: with the marks that give a letter its sound. This is my own approach for beginners.',
+    'm1.t':'The vowel marks','m1.p':'Fatha, Kasra and Damma first. You learn how a letter sounds before you write it, which removes a lot of confusion at the start.',
+    'm2.t':'The letters','m2.p':'Then the letters with their names and sounds, with plenty of repetition and short reading exercises until they stick.',
+    'm3.t':'The dots','m3.p':'Finally the dots that separate similar letters, such as ب ت ث or ج ح خ. After that you stop mixing them up.',
+    'method.note':'This is my own approach for beginners, not the only one that works. It suits learners who want to read confidently soon and have little time at the start.',
+    'lessons.eyebrow':'How it works','lessons.h2':'How the lessons work',
+    'lessons.p':'Everything online, everything one to one. You need no previous knowledge and no special equipment.',
+    'w1.t':'Online, one to one','w1.p':'We meet on Zoom or Google Meet. A phone or laptop and a stable connection are all you need.',
+    'w2.t':'Your pace, your level','w2.p':'We start where you are, whether you are seeing Arabic script for the first time or already read and want to improve your pronunciation.',
+    'w3.t':'Practice between lessons','w3.p':'After each lesson you get short exercises. Ten minutes a day does more at the beginning than one long session a week.',
+    'w4.t':'Times arranged directly','w4.p':'We find the times together. Just tell me what suits you, even if you live in another time zone.',
+    'about.h2':'About me',
+    'about.p1':'My name is Mohamed Mohy. I am a native Arabic speaker from Cairo, Egypt. I hold Tajweed certificates (DKW).',
+    'about.p2':'I have been learning German myself for several years, so I know how it feels to learn a new script from scratch: the marks, the pronunciation, the hesitation at first reading. That is exactly where I meet my students.',
+    'about.p3':'I teach children and adults, complete beginners and people coming back to it, and I follow the goal you bring.',
+    'fact.1':'Native Arabic speaker, raised in Egypt','fact.2':'I hold Tajweed certificates (DKW).',
+    'fact.3':'German at B2 level','fact.4':'Online one-to-one lessons for children and adults',
+    'forwhom.eyebrow':'Who it is for','forwhom.h2':'Does this fit you?',
+    'fw.1':'You live in a German-speaking country and want to learn Arabic or to read the Quran, or you want that for your children.',
+    'fw.2':'You can already read but want to learn pronunciation and the Tajweed rules properly.',
+    'fw.3':'You have little time and prefer short, regular lessons to a long course.',
+    'faq.eyebrow':'FAQ','faq.h2':'Questions I get often',
+    'q1':'Do I need any previous knowledge?','a1':'No. We can start from zero, with the vowel marks and the first letters. If you already know some, we start where you are.',
+    'q2':'What happens in the first lesson?','a2':'We talk briefly about your goal and your level, then start with the first step. After that you can already see whether my approach suits you.',
+    'q3':'Which language do you teach in?','a3':'I explain in German, I speak German at B2 level. We build Arabic up step by step.',
+    'q4':'Do you teach children too?','a4':'Yes, children and adults. With children I work in short units with lots of repetition, so it never becomes too much.',
+    'q5':'What does a lesson cost?','a5':'We discuss prices directly on WhatsApp. Write me briefly what you would like to learn and you will get a personal answer.',
+    'q6':'How often should I practise?','a6':'We decide that together. At the beginning short, regular lessons usually work better than long gaps.',
+    'contact.eyebrow':'Contact','contact.h2':'Message me on WhatsApp',
+    'contact.p':'The fastest way is a short message. Tell me what you would like to learn and when you have time, and I will answer personally.',
+    'contact.cta':'Open WhatsApp','contact.numlabel':'WhatsApp number',
+    'footer.left':'© 2026 Mohamed Mohy · Arabic and Quran lessons online','footer.top':'Back to top'
+  };
+  var TITLE_EN = 'Learn Arabic and the Quran with Mohamed Mohy - one-to-one lessons online';
+  var DESC_EN = 'Learn to read and write Arabic and to recite the Quran with Tajweed: one-to-one online lessons with a native Arabic speaker, explained in German.';
+
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var buttons = document.querySelectorAll('.lang button');
+
+  function apply(lang){
+    var dict = lang === 'ar' ? AR : (lang === 'en' ? EN : DE);
+    nodes.forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      var v = dict[k];
+      if (v === undefined) v = DE[k];
+      if (v !== undefined) el.textContent = v;
+    });
+    document.documentElement.lang = lang;
+    document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+    document.title = lang === 'ar' ? TITLE_AR : (lang === 'en' ? TITLE_EN : TITLE_DE);
+    metaDesc.setAttribute('content', lang === 'ar' ? DESC_AR : (lang === 'en' ? DESC_EN : DESC_DE));
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+    try { localStorage.setItem('mm-lang', lang); } catch (e) {}
+  }
+
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+
+  var saved = 'de';
+  try { saved = localStorage.getItem('mm-lang') || 'de'; } catch (e) {}
+  if (saved === 'ar' || saved === 'en') apply(saved);
+})();
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/ar" data-netlify-deploy-id="6b15d1170e8fb65056537f2e" data-netlify-site-id="5c0bafca-47ce-48ea-b620-1916d0561f6f" data-agent-runner-id="6b15d0b58703e4c3a00492a1"></script>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="5c0bafca-47ce-48ea-b620-1916d0561f6f" data-app-host="app.netlify.com" data-account-tier="free"></script>
