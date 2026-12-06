@@ -2,138 +2,223 @@
 <html lang="de" dir="ltr">
 <head>
 <meta charset="utf-8">
-<!-- This site is hosted on Netlify. Anyone can build and deploy a site
-     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=5c0bafca-47ce-48ea-b620-1916d0561f6f
-     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arabisch &amp; Koran lernen mit Mohamed Mohy – Einzelunterricht online</title>
 <meta name="description" content="Arabisch lesen und schreiben sowie Koranrezitation mit Tajweed lernen – Einzelunterricht online mit einem arabischen Muttersprachler, erklärt auf Deutsch.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#152a22">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23152a22'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='26' fill='%23c3a15a' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#12261f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312261f'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='26' fill='%23c9a75f' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E">
 <style>
 :root{
-  --ink:#152a22; --ink-2:#20493a; --cream:#f8f4ea; --cream-2:#fffdf7;
-  --gold:#c3a15a; --muted:#5d6b64; --line:rgba(21,42,34,.13);
-  --wa:#1d6b46; --radius:18px; --max:1060px;
+  --ink:#12261f; --ink-2:#1b3a2f; --ink-3:#0d1c17;
+  --cream:#f7f2e6; --cream-2:#fffdf7; --cream-3:#f1ebdc;
+  --gold:#c9a75f; --gold-2:#e2c98d; --gold-ink:#8a6d2f;
+  --muted:#5b6a62; --line:rgba(18,38,31,.13);
+  --wa:#1d6b46; --radius:20px; --max:1060px;
+  --pad:clamp(52px,8vw,92px);
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --ar:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,"Traditional Arabic",serif;
 }
-*{box-sizing:border-box}
+*,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-size:17px;line-height:1.65;
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
-  font-weight:600;line-height:1.16;letter-spacing:-.01em;margin:0}
-h1{font-size:clamp(1.85rem,6vw,3.1rem)}
-h2{font-size:clamp(1.45rem,4.4vw,2.1rem)}
-h3{font-size:1.12rem}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.14;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7.2vw,3.4rem)}
+h2{font-size:clamp(1.5rem,4.6vw,2.2rem)}
+h3{font-size:1.1rem;line-height:1.3}
 p{margin:0}
 a{color:inherit}
-.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
-.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
-html[dir=rtl] body{font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,sans-serif;line-height:1.9}
-html[dir=rtl] .eyebrow{letter-spacing:0}
-html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{letter-spacing:0;line-height:1.35}
+img,svg{max-width:100%}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(18px,5vw,28px)}
+section{padding:var(--pad) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font:700 .73rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink)}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--gold);border-radius:2px;flex:0 0 18px}
+.section-head{max-width:62ch;margin-bottom:clamp(24px,4vw,38px)}
+.section-head h2{margin-top:12px}
+.section-head p{margin-top:12px;color:#3f4d47;font-size:1.04rem}
+html[dir=rtl] body{font-family:var(--ar);line-height:1.85}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{font-family:var(--ar);letter-spacing:0;line-height:1.4}
+html[dir=rtl] .eyebrow{letter-spacing:0;text-transform:none;font-size:.82rem}
+html[dir=rtl] .nav a{letter-spacing:0}
+
+/* a11y skip link */
+.skip{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;inset-inline-start:12px;top:12px;width:auto;height:auto;margin:0;padding:10px 16px;background:var(--ink);color:var(--cream);border-radius:10px;z-index:99;clip-path:none}
 
 /* header */
-.site-header{position:sticky;top:0;z-index:20;background:rgba(248,244,234,.9);
-  backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
-.header-in{display:flex;align-items:center;gap:14px;min-height:64px;padding-top:10px;padding-bottom:10px}
+.site-header{position:sticky;top:0;z-index:30;background:rgba(247,242,230,.9);
+  -webkit-backdrop-filter:blur(12px) saturate(150%);backdrop-filter:blur(12px) saturate(150%);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:12px;min-height:62px;padding-top:9px;padding-bottom:9px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:1 1 auto;min-width:0}
-.mono{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:var(--ink);
-  color:var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-size:.95rem;letter-spacing:.04em}
+.mono{width:38px;height:38px;flex:0 0 38px;border-radius:12px;background:var(--ink);color:var(--gold);
+  display:grid;place-items:center;font-family:Georgia,serif;font-size:.92rem;letter-spacing:.06em}
 .brand-txt{display:flex;flex-direction:column;min-width:0}
-.brand-name{font-weight:700;font-size:.98rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand-sub{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
-.nav{display:none}
-.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--cream-2)}
-.lang button{border:0;background:none;font:inherit;font-size:.78rem;font-weight:700;letter-spacing:.04em;
-  color:var(--muted);padding:5px 9px;border-radius:999px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--ink);color:#f8f4ea}
+.brand-name{font-weight:700;font-size:.95rem;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-sub{font-size:.76rem;line-height:1.3;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{display:none;gap:18px;font-size:.9rem;min-width:0}
+@media(min-width:1020px){.nav{display:flex}}
+.nav a{text-decoration:none;color:#3d4b45;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
+.lang{display:flex;gap:2px;background:rgba(18,38,31,.07);padding:3px;border-radius:999px;flex:0 0 auto;direction:ltr}
+.lang button{border:0;background:none;font:700 .76rem/1 var(--sans);letter-spacing:.05em;color:#4b5a53;
+  padding:8px 10px;border-radius:999px;cursor:pointer;transition:background .15s,color .15s}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.lang button:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;
+  font:600 1rem/1 var(--sans);padding:15px 22px;border-radius:999px;border:1px solid transparent;
+  transition:transform .15s,box-shadow .15s,background .15s,border-color .15s}
+.btn svg{width:20px;height:20px;flex:0 0 20px}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(29,107,70,.9)}
+.btn-wa:hover{transform:translateY(-1px);box-shadow:0 16px 30px -14px rgba(29,107,70,.95)}
+.btn-ghost{border-color:rgba(247,242,230,.42);color:#f3eee1}
+.btn-ghost:hover{background:rgba(247,242,230,.1);border-color:rgba(247,242,230,.7)}
+.btn-gold{background:var(--gold);color:#20180a;box-shadow:0 14px 28px -16px rgba(138,109,47,.9)}
+.btn-gold:hover{transform:translateY(-1px);background:var(--gold-2)}
+html[dir=rtl] .btn{font-family:var(--ar);font-size:1.02rem}
 
 /* hero */
-.hero{position:relative;overflow:hidden;color:#f3efe2;
-  background:linear-gradient(165deg,#102a20 0%,#1d4736 55%,#12302a 100%)}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
-  background-image:radial-gradient(circle at 18% 12%,rgba(195,161,90,.22),transparent 42%),
-                   radial-gradient(circle at 88% 78%,rgba(195,161,90,.14),transparent 46%)}
-.hero-in{position:relative;z-index:1;padding-top:52px;padding-bottom:56px;display:grid;gap:26px}
-.hero h1{color:#fbf7ec;max-width:19ch}
-.hero-lead{max-width:56ch;color:#d9e2d8;font-size:1.02rem}
-.hero .eyebrow{color:var(--gold)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
-.chips li{font-size:.8rem;padding:6px 12px;border-radius:999px;border:1px solid rgba(243,239,226,.28);
-  color:#eee8d7;background:rgba(255,255,255,.05)}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
-  font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid transparent;
-  transition:transform .15s ease,box-shadow .15s ease}
-.btn:active{transform:translateY(1px)}
-.btn-wa{background:#f3efe2;color:#123024;box-shadow:0 8px 24px rgba(0,0,0,.22)}
-.btn-wa:hover{box-shadow:0 10px 28px rgba(0,0,0,.3)}
-.btn-ghost{border-color:rgba(243,239,226,.4);color:#f3efe2}
-.btn svg{width:20px;height:20px;flex:0 0 20px}
+.hero{position:relative;overflow:hidden;color:#f3eee1;padding:clamp(52px,9vw,104px) 0 clamp(44px,7vw,86px);
+  background:
+    radial-gradient(120% 85% at 88% -12%, #24503f 0%, rgba(36,80,63,0) 62%),
+    radial-gradient(95% 70% at 6% 112%, #18382d 0%, rgba(24,56,45,0) 58%),
+    var(--ink)}
+.hero::before{content:"";position:absolute;left:-15%;top:-35%;width:75%;height:120%;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(201,167,95,.30),rgba(201,167,95,0) 72%);
+  animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-4%,-3%,0) scale(1)}to{transform:translate3d(12%,8%,0) scale(1.18)}}
+@media (prefers-reduced-motion: reduce){.hero::before{animation:none}}
+.hero-in{position:relative;z-index:1;max-width:760px}
+.hero .eyebrow{color:var(--gold-2)}
+.hero h1{margin-top:16px;color:#fdfaf2}
+.hero-lead{margin-top:18px;font-size:clamp(1.02rem,2.4vw,1.16rem);color:#dfd8c6;max-width:58ch}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:26px 0 0}
+.chips li{font-size:.84rem;font-weight:600;letter-spacing:.01em;color:#f0e9d8;
+  border:1px solid rgba(201,167,95,.42);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 13px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-foot{margin-top:22px;font-size:.9rem;color:#b9c6bd}
 
-/* sections */
-section{padding:56px 0}
-.section-head{display:grid;gap:10px;margin-bottom:26px;max-width:62ch}
-.section-head p{color:var(--muted)}
-.grid{display:grid;gap:16px}
-.card{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+/* grids & cards */
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,3.4vw,26px);box-shadow:0 18px 34px -32px rgba(18,38,31,.55)}
 .card h3{margin-bottom:8px}
-.card p{color:#3d4f47;font-size:.97rem}
-.card .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
-  background:rgba(195,161,90,.16);color:#8a6d27;font-weight:700;font-size:.9rem;margin-bottom:12px}
-.tint{background:#f2ecdc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.note{margin-top:18px;font-size:.9rem;color:var(--muted);max-width:64ch}
-.two{display:grid;gap:26px}
-.about-card{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
-.about-card .mono{width:56px;height:56px;flex-basis:56px;font-size:1.15rem;margin-bottom:16px}
-.about-card p+p{margin-top:12px}
-.facts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
-.facts li{font-size:.92rem;color:#3d4f47;padding-left:22px;position:relative}
-.facts li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;
-  border:2px solid var(--gold);transform:rotate(45deg)}
-html[dir=rtl] .facts li{padding-left:0;padding-right:22px}
-html[dir=rtl] .facts li::before{left:auto;right:0}
+.card p{color:#3f4d47;font-size:.98rem}
+.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;margin-bottom:12px;
+  background:rgba(201,167,95,.16);color:var(--gold-ink);font:700 .9rem/1 var(--sans)}
+.tint{background:linear-gradient(180deg,var(--cream-3),var(--cream))}
+.note{margin-top:18px;font-size:.94rem;color:var(--muted);max-width:64ch}
+
+/* letters plate */
+.plate{max-width:760px;margin-inline:auto;background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(14px,3vw,26px);box-shadow:0 26px 50px -40px rgba(18,38,31,.6)}
+.plate-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.plate-title{font:700 .72rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+html[dir=rtl] .plate-title{letter-spacing:0;text-transform:none;font-size:.84rem}
+.plate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(7px,1.6vw,12px)}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;
+  padding:6px 2px;color:var(--gold-ink)}
+.ph b{font-family:var(--ar);font-size:clamp(1.5rem,5.4vw,1.9rem);font-weight:600;color:var(--ink);line-height:1.5}
+.ph span{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.cell{display:grid;place-items:center;min-height:clamp(66px,17vw,100px);border-radius:14px;
+  background:#fbf7ee;border:1px solid rgba(18,38,31,.08);
+  font-family:var(--ar);font-weight:600;font-size:clamp(2.35rem,10vw,3.2rem);line-height:1;color:#0f221b;
+  padding:.16em 0 .2em;transition:background .18s,border-color .18s}
+.cell:hover{background:rgba(201,167,95,.14);border-color:rgba(201,167,95,.5)}
+.rowlab{display:grid;place-items:center;font-family:var(--ar);font-size:.8rem;color:var(--muted);letter-spacing:0}
+.plate-note{margin-top:14px;font-size:.88rem;color:var(--muted)}
+.dots{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.dots li{list-style:none;display:flex;align-items:center;gap:10px;background:var(--cream-2);
+  border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-family:var(--ar);
+  font-size:clamp(1.35rem,5.2vw,1.7rem);font-weight:600;color:var(--ink);unicode-bidi:isolate;letter-spacing:.06em}
+.dots-wrap{max-width:760px;margin:clamp(26px,4vw,38px) auto 0}
+.dots-wrap h3{font-size:1.02rem;margin-bottom:6px}
+.dots-wrap p{font-size:.95rem;color:#3f4d47;max-width:60ch}
+
+/* steps strip */
+.steps{display:grid;gap:14px;margin-top:clamp(20px,3vw,8px)}
+@media(min-width:840px){.steps{grid-template-columns:repeat(3,1fr);gap:18px}}
+.step{position:relative;background:var(--cream-2);border:1px solid var(--line);border-radius:18px;
+  padding:clamp(18px,3vw,24px)}
+.step-ico{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;margin-bottom:14px;
+  background:rgba(18,38,31,.055);color:var(--gold-ink)}
+.step-ico svg{width:22px;height:22px}
+.step-n{position:absolute;top:clamp(16px,3vw,22px);inset-inline-end:clamp(16px,3vw,22px);
+  font:700 .72rem/1 var(--sans);letter-spacing:.16em;color:var(--gold-ink)}
+.step h3{margin-bottom:7px;font-size:1.05rem}
+.step p{font-size:.95rem;color:#3f4d47}
+.steps-rule{display:none}
+@media(min-width:840px){
+  .steps-rule{display:block;position:relative;height:2px;margin:26px 8% -14px;border-radius:2px;
+    background:linear-gradient(90deg,rgba(201,167,95,.55),rgba(201,167,95,.15))}
+}
+
+/* demo block */
+.demo{position:relative;display:grid;gap:18px;background:linear-gradient(135deg,#fffdf7 0%,#f4ecdb 100%);
+  border:1px solid rgba(201,167,95,.45);border-radius:var(--radius);padding:clamp(20px,4vw,34px);
+  box-shadow:0 24px 44px -38px rgba(138,109,47,.9);overflow:hidden}
+@media(min-width:760px){.demo{grid-template-columns:1.35fr .65fr;align-items:center}}
+.demo::after{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--gold),rgba(201,167,95,.25))}
+.demo h2{margin-top:10px}
+.demo p{margin-top:10px;color:#3f4d47;max-width:52ch}
+.demo-note{margin-top:10px;font-size:.85rem;color:var(--muted)}
+.demo-cta{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+@media(min-width:760px){.demo-cta{align-items:flex-end}}
+.demo-cta .btn{width:100%}
+@media(min-width:760px){.demo-cta .btn{width:auto}}
+
+/* about */
+.two{display:grid;gap:clamp(20px,4vw,34px)}
+@media(min-width:860px){.two{grid-template-columns:1.05fr .95fr;align-items:start}}
+.about-card{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,3.6vw,30px);box-shadow:0 18px 34px -32px rgba(18,38,31,.55)}
+.about-card .mono{margin-bottom:14px}
+.about-card h2{margin-bottom:12px}
+.about-card p+p{margin-top:11px}
+.about-card p{color:#3f4d47;font-size:.99rem}
+.facts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px}
+.facts li{position:relative;padding-inline-start:24px;font-size:.95rem;color:#2f3d37}
+.facts li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:8px;height:8px;
+  border-radius:50%;background:var(--gold)}
 
 /* faq */
-details{background:var(--cream-2);border:1px solid var(--line);border-radius:14px;padding:0}
-details+details{margin-top:10px}
-summary{cursor:pointer;padding:16px 18px;font-weight:700;font-size:.98rem;list-style:none;
-  display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq-list{display:grid;gap:10px;max-width:70ch}
+details{background:var(--cream-2);border:1px solid var(--line);border-radius:16px;padding:0 18px;
+  transition:border-color .15s,box-shadow .15s}
+details[open]{border-color:rgba(201,167,95,.55);box-shadow:0 16px 30px -30px rgba(18,38,31,.6)}
+summary{list-style:none;cursor:pointer;font-weight:600;font-size:1rem;padding:16px 0;
+  display:flex;align-items:center;justify-content:space-between;gap:14px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--gold);font-weight:400;font-size:1.35rem;line-height:1}
+summary::after{content:"+";font-family:var(--serif);font-size:1.3rem;color:var(--gold-ink);line-height:1}
 details[open] summary::after{content:"–"}
-details .answer{padding:0 18px 18px;color:#3d4f47;font-size:.96rem}
+.answer{padding-bottom:16px;color:#3f4d47;font-size:.97rem}
 
 /* contact */
-.contact{background:var(--ink);color:#f3efe2;padding:56px 0}
-.contact h2{color:#fbf7ec}
-.contact p{color:#d5ded4;max-width:52ch}
-.contact .btn-wa{margin-top:22px}
-.phone{margin-top:14px;font-size:.92rem;color:#b9c7bd;letter-spacing:.04em}
-.phone b{color:#f3efe2;font-weight:600;letter-spacing:.02em}
-footer{background:#0f2119;color:#9fb0a5;font-size:.85rem;padding:26px 0}
-.foot-in{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
-footer a{color:#cdd8cf;text-decoration:none}
+.contact{position:relative;overflow:hidden;color:#f3eee1;text-align:center;
+  background:radial-gradient(110% 80% at 50% -20%,#24503f 0%,rgba(36,80,63,0) 60%),var(--ink);
+  padding:clamp(52px,8vw,90px) 0}
+.contact .eyebrow{color:var(--gold-2);justify-content:center}
+.contact h2{margin-top:14px;color:#fdfaf2}
+.contact p{margin:14px auto 0;max-width:56ch;color:#dfd8c6}
+.contact .btn{margin-top:26px}
+.phone{margin-top:16px;font-size:.92rem;color:#b9c6bd}
+.phone b{color:#f3eee1;font-weight:600}
+
+footer{padding:26px 0;background:var(--cream-3);border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+footer a{text-decoration:none;color:var(--muted)}
+footer a:hover{color:var(--ink)}
 
 /* netlify badge safety */
 #netlify-badge,.netlify-badge,#nl-badge-frame,[id^="nl-badge"],iframe[src*="netlify"]{display:none!important}
-
-@media (min-width:760px){
-  .nav{display:flex;gap:22px;font-size:.9rem}
-  .nav a{text-decoration:none;color:#3d4f47}
-  .nav a:hover{color:var(--ink)}
-  .hero-in{padding-top:76px;padding-bottom:80px}
-  .grid-3{grid-template-columns:repeat(3,1fr)}
-  .grid-2{grid-template-columns:repeat(2,1fr)}
-  .two{grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
-  section{padding:72px 0}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#unterricht" data-i18n="skip">Zum Inhalt</a>
 <header class="site-header">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="Mohamed Mohy">
@@ -145,6 +230,7 @@ footer a{color:#cdd8cf;text-decoration:none}
     </a>
     <nav class="nav" aria-label="Menu">
       <a href="#unterricht" data-i18n="nav.learn">Unterricht</a>
+      <a href="#schrift" data-i18n="nav.script">Schrift</a>
       <a href="#methode" data-i18n="nav.method">Methode</a>
       <a href="#ablauf" data-i18n="nav.lessons">Ablauf</a>
       <a href="#ueber-mich" data-i18n="nav.about">Über mich</a>
@@ -161,7 +247,7 @@ footer a{color:#cdd8cf;text-decoration:none}
 
 <main>
 <section class="hero">
-  <div class="wrap hero-in">
+    <div class="wrap hero-in">
     <p class="eyebrow" data-i18n="hero.eyebrow">Online-Einzelunterricht</p>
     <h1 data-i18n="hero.h1">Arabisch und den Koran lesen lernen – Schritt für Schritt</h1>
     <p class="hero-lead" data-i18n="hero.lead">Ich bin arabischer Muttersprachler und unterrichte Arabisch und Koranrezitation online, eins zu eins. Ich erkläre auf Deutsch, damit Sie vom ersten Tag an folgen können – auch wenn Sie bei null anfangen.</p>
@@ -175,8 +261,9 @@ footer a{color:#cdd8cf;text-decoration:none}
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.19-.31a8.16 8.16 0 0 1-1.25-4.35c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.2-8.26 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.68 4.25 3.76.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
         <span data-i18n="cta.wa">Auf WhatsApp schreiben</span>
       </a>
-      <a class="btn btn-ghost" href="#methode" data-i18n="cta.more">So arbeite ich</a>
+      <a class="btn btn-ghost" href="#schrift" data-i18n="cta.more">Die Schrift sehen</a>
     </div>
+    <p class="hero-foot" data-i18n="hero.foot">Einzelunterricht per Zoom oder Google Meet · Kinder und Erwachsene · Erklärt auf Deutsch</p>
   </div>
 </section>
 
@@ -198,13 +285,55 @@ footer a{color:#cdd8cf;text-decoration:none}
       </article>
       <article class="card">
         <h3 data-i18n="l3.t">Eins zu eins, verständlich erklärt</h3>
-        <p data-i18n="l3.p">Jede Stunde ist Einzelunterricht. Ich erkläre auf Deutsch (ich spreche Deutsch auf B2-Niveau) – und wir bauen Arabisch Schritt für Schritt auf.</p>
+        <p data-i18n="l3.p">Jede Stunde ist Einzelunterricht. Ich erkläre auf Deutsch (ich spreche Deutsch auf B2-Niveau) und wir bauen Arabisch Schritt für Schritt auf.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section id="methode" class="tint">
+<section id="schrift" class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="letters.eyebrow">Die Schrift</p>
+      <h2 data-i18n="letters.h2">Das ist es, was Sie bei mir lernen</h2>
+      <p data-i18n="letters.p">Zuerst die Vokalzeichen: Fatha, Kasra und Damma geben jedem Buchstaben seinen Klang. Danach kommen die Buchstaben selbst – hier mit drei Vokalen, so wie wir sie in der ersten Stunde lesen.</p>
+    </div>
+
+    <div class="plate">
+      <div class="plate-head">
+        <span class="plate-title" data-i18n="plate.title">Buchstaben mit Vokalzeichen</span>
+      </div>
+      <div class="plate-grid" role="table" aria-label="Buchstaben mit Vokalzeichen">
+        <div class="ph" role="columnheader"><b>فَ</b><span data-i18n="haraka.a">Fatha · a</span></div>
+        <div class="ph" role="columnheader"><b>فِ</b><span data-i18n="haraka.i">Kasra · i</span></div>
+        <div class="ph" role="columnheader"><b>فُ</b><span data-i18n="haraka.u">Damma · u</span></div>
+        <div class="cell">بَ</div><div class="cell">بِ</div><div class="cell">بُ</div>
+        <div class="cell">تَ</div><div class="cell">تِ</div><div class="cell">تُ</div>
+        <div class="cell">ثَ</div><div class="cell">ثِ</div><div class="cell">ثُ</div>
+        <div class="cell">نَ</div><div class="cell">نِ</div><div class="cell">نُ</div>
+        <div class="cell">مَ</div><div class="cell">مِ</div><div class="cell">مُ</div>
+        <div class="cell">لَ</div><div class="cell">لِ</div><div class="cell">لُ</div>
+        <div class="cell">كَ</div><div class="cell">كِ</div><div class="cell">كُ</div>
+      </div>
+      <p class="plate-note" data-i18n="plate.note">Beispiel: ein Buchstabe mit Fatha (ba), Kasra (bi) und Damma (bu). Genauso gehen wir Buchstabe für Buchstabe durch.</p>
+    </div>
+
+    <div class="dots-wrap">
+      <h3 data-i18n="dots.h3">Und die Punkte unterscheiden die Buchstaben</h3>
+      <p data-i18n="dots.p">Gleiche Form, ein Punkt mehr oder weniger – und ein anderer Laut. Deshalb kommen die Punkte bei mir zuletzt, wenn die Formen schon sitzen.</p>
+      <ul class="dots">
+        <li dir="rtl">ب ت ث</li>
+        <li dir="rtl">ج ح خ</li>
+        <li dir="rtl">د ذ</li>
+        <li dir="rtl">ر ز</li>
+        <li dir="rtl">س ش</li>
+        <li dir="rtl">ص ض</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="methode">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow" data-i18n="method.eyebrow">Meine Methode</p>
@@ -225,37 +354,59 @@ footer a{color:#cdd8cf;text-decoration:none}
       <article class="card">
         <span class="num" aria-hidden="true">3</span>
         <h3 data-i18n="m3.t">Die Punkte</h3>
-        <p data-i18n="m3.p">Zum Schluss die Punkte, die ähnliche Buchstaben unterscheiden – ب ت ث oder ج ح خ. Danach verwechselt man sie nicht mehr.</p>
+        <p data-i18n="m3.p">Zum Schluss die Punkte, die ähnliche Buchstaben unterscheiden. Danach verwechselt man sie nicht mehr.</p>
       </article>
     </div>
     <p class="note" data-i18n="method.note">Das ist mein eigener Weg für Anfänger und nicht der einzige, der funktioniert. Er passt gut zu Lernenden, die schnell sicher lesen wollen und am Anfang wenig Zeit haben.</p>
   </div>
 </section>
 
-<section id="ablauf">
+<section id="ablauf" class="tint">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow" data-i18n="lessons.eyebrow">Ablauf</p>
-      <h2 data-i18n="lessons.h2">Wie die Stunden laufen</h2>
-      <p data-i18n="lessons.p">Alles online, alles im Einzelunterricht. Sie brauchen kein Vorwissen und keine bestimmte Ausrüstung.</p>
+      <p class="eyebrow" data-i18n="steps.eyebrow">Ablauf</p>
+      <h2 data-i18n="steps.h2">So läuft eine Stunde</h2>
+      <p data-i18n="steps.p">Drei Schritte, jede Stunde. Sie brauchen kein Vorwissen und keine bestimmte Ausrüstung.</p>
     </div>
-    <div class="grid grid-2">
-      <article class="card">
-        <h3 data-i18n="w1.t">Online, eins zu eins</h3>
-        <p data-i18n="w1.p">Wir treffen uns per Zoom oder Google Meet. Ein Handy oder Laptop und eine stabile Internetverbindung genügen.</p>
+    <div class="steps">
+      <article class="step">
+        <span class="step-n" aria-hidden="true">01</span>
+        <span class="step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.8 8.8 0 0 1-3.7-.8L3 20.5l1.6-4.7a8.2 8.2 0 0 1-1.1-4.2A8.4 8.4 0 0 1 12 3.3a8.4 8.4 0 0 1 9 8.2Z"/><path d="M8.5 10.8h7M8.5 14h4.5"/></svg></span>
+        <h3 data-i18n="s1.t">Zuerst Ihr Stand</h3>
+        <p data-i18n="s1.p">Wir sprechen kurz: Was können Sie schon, was ist Ihr Ziel, und wie viel Zeit haben Sie pro Woche?</p>
       </article>
-      <article class="card">
-        <h3 data-i18n="w2.t">Ihr Tempo, Ihr Stand</h3>
-        <p data-i18n="w2.p">Wir beginnen dort, wo Sie stehen – ob Sie zum ersten Mal arabische Schrift sehen oder schon lesen können und die Aussprache verbessern wollen.</p>
+      <article class="step">
+        <span class="step-n" aria-hidden="true">02</span>
+        <span class="step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5A2.5 2.5 0 0 1 20 21.5Z"/></svg></span>
+        <h3 data-i18n="s2.t">Dann lesen wir zusammen</h3>
+        <p data-i18n="s2.p">Ich erkläre auf Deutsch, wir lesen laut, und ich korrigiere die Aussprache sofort – Buchstabe für Buchstabe.</p>
       </article>
-      <article class="card">
-        <h3 data-i18n="w3.t">Übungen zwischen den Stunden</h3>
-        <p data-i18n="w3.p">Nach jeder Stunde bekommen Sie kurze Übungen. Zehn Minuten am Tag bringen am Anfang mehr als eine lange Sitzung pro Woche.</p>
+      <article class="step">
+        <span class="step-n" aria-hidden="true">03</span>
+        <span class="step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.6"/><path d="M20 4v4.6h-4.6"/><path d="M20 12a8 8 0 0 1-13.7 5.7L4 15.4"/><path d="M4 20v-4.6h4.6"/></svg></span>
+        <h3 data-i18n="s3.t">Danach üben Sie kurz</h3>
+        <p data-i18n="s3.p">Sie bekommen eine kleine Übung für die Woche. Zehn Minuten am Tag bringen am Anfang mehr als eine lange Sitzung.</p>
       </article>
-      <article class="card">
-        <h3 data-i18n="w4.t">Termine direkt abgesprochen</h3>
-        <p data-i18n="w4.p">Wir finden die Zeiten zusammen. Sagen Sie mir einfach, wann es bei Ihnen passt – auch wenn Sie in einer anderen Zeitzone leben.</p>
-      </article>
+    </div>
+    <p class="note" data-i18n="steps.note">Wir treffen uns per Zoom oder Google Meet. Ein Handy oder Laptop und eine stabile Internetverbindung genügen. Die Termine sprechen wir direkt ab – auch wenn Sie in einer anderen Zeitzone leben.</p>
+  </div>
+</section>
+
+<section id="demo" style="padding-top:0">
+  <div class="wrap">
+    <div class="demo">
+      <div>
+        <p class="eyebrow" data-i18n="demo.eyebrow">Kostenlos ausprobieren</p>
+        <h2 data-i18n="demo.h2">Erst ausprobieren, dann schreiben</h2>
+        <p data-i18n="demo.p">Ich habe ein kleines Lernspiel gebaut: Buchstaben und Vokalzeichen, zum Anhören und Antippen, direkt im Browser. Es kostet nichts und zeigt Ihnen, wie mein Unterricht aufgebaut ist.</p>
+        <p class="demo-note" data-i18n="demo.note">Öffnet in einem neuen Tab.</p>
+      </div>
+      <div class="demo-cta">
+        <a class="btn btn-gold" href="https://buchstaben-lernspiel.netlify.app/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 16 12l-7 6.5"/></svg>
+          <span data-i18n="demo.cta">Lernspiel öffnen</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -271,7 +422,7 @@ footer a{color:#cdd8cf;text-decoration:none}
       <ul class="facts">
         <li data-i18n="fact.1">Muttersprachler Arabisch, aufgewachsen in Ägypten</li>
         <li data-i18n="fact.2">Ich habe Tadschwid-Zertifikate (DKW).</li>
-        <li data-i18n="fact.3">Deutsch auf B2-Niveau</li>
+        <li data-i18n="fact.3">Deutsch auf B2-Niveau, Erklärung auf Deutsch</li>
         <li data-i18n="fact.4">Unterricht online, eins zu eins, für Kinder und Erwachsene</li>
       </ul>
     </div>
@@ -295,30 +446,32 @@ footer a{color:#cdd8cf;text-decoration:none}
       <p class="eyebrow" data-i18n="faq.eyebrow">Häufige Fragen</p>
       <h2 data-i18n="faq.h2">Fragen, die oft kommen</h2>
     </div>
-    <details open>
-      <summary data-i18n="q1">Brauche ich Vorkenntnisse?</summary>
-      <p class="answer" data-i18n="a1">Nein. Wir können bei null anfangen: mit den Vokalzeichen und den ersten Buchstaben. Wenn Sie schon etwas können, steigen wir dort ein, wo Sie stehen.</p>
-    </details>
-    <details>
-      <summary data-i18n="q2">Wie läuft die erste Stunde ab?</summary>
-      <p class="answer" data-i18n="a2">Wir sprechen kurz über Ihr Ziel und Ihren Stand und beginnen dann mit dem ersten Schritt. Danach sehen Sie schon, ob mein Weg zu Ihnen passt.</p>
-    </details>
-    <details>
-      <summary data-i18n="q3">In welcher Sprache unterrichten Sie?</summary>
-      <p class="answer" data-i18n="a3">Ich erkläre auf Deutsch – ich spreche Deutsch auf B2-Niveau. Arabisch bauen wir Schritt für Schritt auf.</p>
-    </details>
-    <details>
-      <summary data-i18n="q4">Unterrichten Sie auch Kinder?</summary>
-      <p class="answer" data-i18n="a4">Ja, Kinder und Erwachsene. Bei Kindern arbeite ich mit kurzen Einheiten und viel Wiederholung, damit es nicht zu viel auf einmal wird.</p>
-    </details>
-    <details>
-      <summary data-i18n="q5">Was kostet der Unterricht?</summary>
-      <p class="answer" data-i18n="a5">Die Preise besprechen wir direkt per WhatsApp. Schreiben Sie mir kurz, was Sie lernen möchten – dann bekommen Sie eine persönliche Antwort.</p>
-    </details>
-    <details>
-      <summary data-i18n="q6">Wie oft sollte ich lernen?</summary>
-      <p class="answer" data-i18n="a6">Das entscheiden wir zusammen. Am Anfang sind kurze, regelmäßige Stunden meist wirksamer als lange Pausen dazwischen.</p>
-    </details>
+    <div class="faq-list">
+      <details open>
+        <summary data-i18n="q1">Brauche ich Vorkenntnisse?</summary>
+        <p class="answer" data-i18n="a1">Nein. Wir können bei null anfangen: mit den Vokalzeichen und den ersten Buchstaben. Wenn Sie schon etwas können, steigen wir dort ein, wo Sie stehen.</p>
+      </details>
+      <details>
+        <summary data-i18n="q2">Wie läuft die erste Stunde ab?</summary>
+        <p class="answer" data-i18n="a2">Wir sprechen kurz über Ihr Ziel und Ihren Stand und beginnen dann mit dem ersten Schritt. Danach sehen Sie schon, ob mein Weg zu Ihnen passt.</p>
+      </details>
+      <details>
+        <summary data-i18n="q3">In welcher Sprache unterrichten Sie?</summary>
+        <p class="answer" data-i18n="a3">Ich erkläre auf Deutsch – ich spreche Deutsch auf B2-Niveau. Arabisch bauen wir Schritt für Schritt auf.</p>
+      </details>
+      <details>
+        <summary data-i18n="q4">Unterrichten Sie auch Kinder?</summary>
+        <p class="answer" data-i18n="a4">Ja, Kinder und Erwachsene. Bei Kindern arbeite ich mit kurzen Einheiten und viel Wiederholung, damit es nicht zu viel auf einmal wird.</p>
+      </details>
+      <details>
+        <summary data-i18n="q5">Was kostet der Unterricht?</summary>
+        <p class="answer" data-i18n="a5">Die Preise besprechen wir direkt per WhatsApp. Schreiben Sie mir kurz, was Sie lernen möchten – dann bekommen Sie eine persönliche Antwort.</p>
+      </details>
+      <details>
+        <summary data-i18n="q6">Wie oft sollte ich lernen?</summary>
+        <p class="answer" data-i18n="a6">Das entscheiden wir zusammen. Am Anfang sind kurze, regelmäßige Stunden meist wirksamer als lange Pausen dazwischen.</p>
+      </details>
+    </div>
   </div>
 </section>
 </main>
@@ -332,7 +485,7 @@ footer a{color:#cdd8cf;text-decoration:none}
       <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.19-.31a8.16 8.16 0 0 1-1.25-4.35c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.2-8.26 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.68 4.25 3.76.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
       <span data-i18n="contact.cta">WhatsApp öffnen</span>
     </a>
-    <p class="phone"><span data-i18n="contact.numlabel">WhatsApp-Nummer</span>: <b dir="ltr">+20 155 5933 869</b></p>
+    <p class="phone"><span data-i18n="contact.numlabel">WhatsApp-Nummer</span>: <b dir="ltr">+20 112 839 5763</b></p>
   </div>
 </section>
 
@@ -353,12 +506,13 @@ footer a{color:#cdd8cf;text-decoration:none}
 
   var AR = {
     'brand.sub':'العربية والتجويد',
-    'nav.learn':'الدروس','nav.method':'طريقتي','nav.lessons':'كيف تسير الحصة','nav.about':'عني','nav.faq':'أسئلة','nav.contact':'تواصل',
+    'nav.learn':'الدروس','nav.script':'الكتابة','nav.method':'طريقتي','nav.lessons':'كيف تسير الحصة','nav.about':'عني','nav.faq':'أسئلة','nav.contact':'تواصل',
     'hero.eyebrow':'دروس فردية عبر الإنترنت',
     'hero.h1':'تعلّم قراءة العربية والقرآن خطوة بخطوة',
     'hero.lead':'أنا متحدث أصلي بالعربية، وأدرّس العربية وتلاوة القرآن عبر الإنترنت، درسًا فرديًا. أشرح بالألمانية حتى تستطيع المتابعة من اليوم الأول، ولو كنت تبدأ من الصفر.',
     'chip.1':'متحدث أصلي بالعربية','chip.2':'شهادات تجويد (DKW)','chip.3':'الألمانية بمستوى B2',
-    'cta.wa':'راسلني على واتساب','cta.more':'كيف أعمل',
+    'cta.wa':'راسلني على واتساب','cta.more':'شاهد الكتابة',
+    'hero.foot':'دروس فردية على Zoom أو Google Meet · للأطفال والكبار · الشرح بالألمانية',
     'learn.eyebrow':'الدروس','learn.h2':'ماذا تتعلم معي',
     'learn.p':'طريقان يكمّل أحدهما الآخر: تعلّم قراءة الكتابة العربية وكتابتها، وتلاوة القرآن بالتجويد.',
     'l1.t':'قراءة العربية وكتابتها من الصفر',
@@ -367,24 +521,34 @@ footer a{color:#cdd8cf;text-decoration:none}
     'l2.p':'نعمل على النطق الصحيح وأحكام التجويد، آيةً آية، وبالسرعة التي تناسبك. حتى لو كنت تقرأ بالفعل لكن نطقك غير مطمئن.',
     'l3.t':'درس فردي بشرح مفهوم',
     'l3.p':'كل حصة درس فردي. أشرح بالألمانية (مستواي B2)، ونبني العربية خطوة بخطوة.',
+    'letters.eyebrow':'الكتابة','letters.h2':'هذا ما ستتعلمه معي',
+    'letters.p':'أولًا الحركات: الفتحة والكسرة والضمة تمنح الحرف صوته. ثم تأتي الحروف نفسها، وهذه هي بالحركات الثلاث كما نقرأها في الحصة الأولى.',
+    'plate.title':'الحروف مع الحركات',
+    'haraka.a':'فتحة · a','haraka.i':'كسرة · i','haraka.u':'ضمة · u',
+    'plate.note':'مثال: حرف واحد مع الفتحة (ba) والكسرة (bi) والضمة (bu). وهكذا نمضي حرفًا حرفًا.',
+    'dots.h3':'والنقط تفرّق بين الحروف',
+    'dots.p':'الشكل واحد، ونقطة تزيد أو تنقص، فيختلف الصوت. لهذا تأتي النقط عندي في الآخر، بعد أن تثبت الأشكال.',
     'method.eyebrow':'طريقتي','method.h2':'أولًا الحركات، ثم الحروف، ثم النقط',
     'method.p':'كثير من الدورات تبدأ بالأبجدية. أنا أبدأ من حيث تبدأ القراءة فعلًا: بالعلامات التي تمنح الحرف صوته. هذا طريقي الخاص للمبتدئين.',
     'm1.t':'الحركات','m1.p':'الفتحة والكسرة والضمة أولًا. تتعلّم كيف يُنطق الحرف قبل أن تكتبه، وهذا يزيل كثيرًا من الالتباس في البداية.',
     'm2.t':'الحروف','m2.p':'ثم تأتي الحروف بأسمائها وأصواتها، مع تكرار كثير وتمارين قراءة قصيرة حتى تثبت.',
-    'm3.t':'النقط','m3.p':'وفي النهاية النقط التي تفرّق بين الحروف المتشابهة: ب ت ث أو ج ح خ. بعدها لن تختلط عليك.',
+    'm3.t':'النقط','m3.p':'وفي النهاية النقط التي تفرّق بين الحروف المتشابهة. بعدها لن تختلط عليك.',
     'method.note':'هذا طريقي الخاص للمبتدئين، وليس الطريق الوحيد الناجح. يناسب من يريد أن يقرأ بثقة بسرعة، ومن وقته محدود في البداية.',
-    'lessons.eyebrow':'كيف تسير الحصة','lessons.h2':'كيف تسير الدروس',
-    'lessons.p':'كل شيء عبر الإنترنت، وكل شيء فردي. لا تحتاج معرفة سابقة ولا أجهزة خاصة.',
-    'w1.t':'عبر الإنترنت، فرديًا','w1.p':'نتقابل على Zoom أو Google Meet. يكفيك هاتف أو لابتوب واتصال إنترنت ثابت.',
-    'w2.t':'سرعتك ومستواك','w2.p':'نبدأ من حيث أنت: سواء كانت هذه أول مرة ترى فيها الحروف العربية، أو تقرأ بالفعل وتريد تحسين النطق.',
-    'w3.t':'تمارين بين الحصص','w3.p':'بعد كل حصة تحصل على تمارين قصيرة. عشر دقائق يوميًا أفضل في البداية من جلسة طويلة في الأسبوع.',
-    'w4.t':'المواعيد بالاتفاق المباشر','w4.p':'نختار الأوقات معًا. قل لي متى يناسبك، ولو كنت في منطقة زمنية أخرى.',
+    'steps.eyebrow':'كيف تسير الحصة','steps.h2':'كيف تسير الحصة الواحدة',
+    'steps.p':'ثلاث خطوات في كل حصة. لا تحتاج معرفة سابقة ولا أجهزة خاصة.',
+    's1.t':'أولًا مستواك','s1.p':'نتكلم قليلًا: ماذا تعرف الآن، وما هدفك، وكم وقتًا لديك في الأسبوع؟',
+    's2.t':'ثم نقرأ معًا','s2.p':'أشرح بالألمانية، ونقرأ بصوت عالٍ، وأصحح النطق فورًا، حرفًا حرفًا.',
+    's3.t':'وبعدها تمرين قصير','s3.p':'تأخذ تمرينًا صغيرًا للأسبوع. عشر دقائق يوميًا أفضل في البداية من جلسة طويلة.',
+    'steps.note':'نتقابل على Zoom أو Google Meet. يكفيك هاتف أو لابتوب واتصال إنترنت ثابت. والمواعيد نتفق عليها مباشرة، ولو كنت في منطقة زمنية أخرى.',
+    'demo.eyebrow':'جرّب مجانًا','demo.h2':'جرّب أولًا، ثم اكتب لي',
+    'demo.p':'صنعت لعبة تعليمية صغيرة: الحروف والحركات، للسمع واللمس، مباشرة في المتصفح. لا تكلف شيئًا، وتريك كيف يكون الدرس عندي.',
+    'demo.note':'تفتح في تبويب جديد.','demo.cta':'افتح اللعبة',
     'about.h2':'عني',
     'about.p1':'اسمي محمد محي، عربي ومتحدث أصلي، وأعيش في القاهرة بمصر. لدي شهادات في التجويد (DKW).',
     'about.p2':'أتعلم الألمانية منذ عدة سنوات، وأعرف كيف يكون تعلّم كتابة جديدة من الصفر: الحروف، والنطق، والتردد في القراءة الأولى. من هنا أبدأ مع طلابي.',
     'about.p3':'أدرّس الأطفال والكبار، المبتدئين ومن يريد العودة من جديد، وأسير حسب هدفك.',
     'fact.1':'متحدث أصلي بالعربية، نشأت في مصر','fact.2':'لدي شهادات في التجويد (DKW).',
-    'fact.3':'الألمانية بمستوى B2','fact.4':'دروس فردية عبر الإنترنت للأطفال والكبار',
+    'fact.3':'الألمانية بمستوى B2، والشرح بالألمانية','fact.4':'دروس فردية عبر الإنترنت للأطفال والكبار',
     'forwhom.eyebrow':'لمن؟','forwhom.h2':'هل هذا مناسب لك؟',
     'fw.1':'تعيش في بلد ناطق بالألمانية وتريد تعلّم العربية أو قراءة القرآن، أو تريد ذلك لأولادك.',
     'fw.2':'تقرأ بالفعل، لكنك تريد تعلّم النطق وأحكام التجويد بشكل صحيح.',
@@ -392,7 +556,7 @@ footer a{color:#cdd8cf;text-decoration:none}
     'faq.eyebrow':'أسئلة متكررة','faq.h2':'أسئلة تأتيني كثيرًا',
     'q1':'هل أحتاج معرفة سابقة؟','a1':'لا. نبدأ من الصفر: بالحركات وأول الحروف. وإن كنت تعرف شيئًا، نبدأ من حيث أنت.',
     'q2':'كيف تكون الحصة الأولى؟','a2':'نتكلم قليلًا عن هدفك ومستواك، ثم نبدأ بالخطوة الأولى. بعدها ترى إن كانت طريقتي تناسبك.',
-    'q3':'بأي لغة تدرّس؟','a3':'أشرح بالألمانية (مستواي B2). والعربية نبنيها خطوة بخطوة.',
+    'q3':'بأي لغة تدرّس؟','a3':'أشرح بالألمانية (مستواي B2)، والعربية نبنيها خطوة بخطوة.',
     'q4':'هل تدرّس الأطفال أيضًا؟','a4':'نعم، الأطفال والكبار. مع الأطفال أعمل بحصص قصيرة وتكرار كثير، حتى لا يكون الحمل كبيرًا.',
     'q5':'كم سعر الدرس؟','a5':'نتكلم في السعر مباشرة على واتساب. اكتب لي ما تريد تعلّمه، وسيصلك رد شخصي.',
     'q6':'كم مرة أحتاج أن أتعلم؟','a6':'نقرّر ذلك معًا. في البداية تكون الحصص القصيرة المنتظمة أنفع من فترات طويلة متقطعة.',
@@ -406,12 +570,13 @@ footer a{color:#cdd8cf;text-decoration:none}
 
   var EN = {
     'brand.sub':'Arabic & Tajweed',
-    'nav.learn':'Lessons','nav.method':'Method','nav.lessons':'How it works','nav.about':'About','nav.faq':'FAQ','nav.contact':'Contact',
+    'nav.learn':'Lessons','nav.script':'The script','nav.method':'Method','nav.lessons':'How it works','nav.about':'About','nav.faq':'FAQ','nav.contact':'Contact',
     'hero.eyebrow':'Online one-to-one lessons',
     'hero.h1':'Learn to read Arabic and the Quran, step by step',
     'hero.lead':'I am a native Arabic speaker and I teach Arabic and Quran recitation online, one to one. I explain in German so you can follow from the first lesson, even if you are starting from zero.',
     'chip.1':'Native Arabic speaker','chip.2':'Tajweed certificates (DKW)','chip.3':'German at B2',
-    'cta.wa':'Message me on WhatsApp','cta.more':'How I teach',
+    'cta.wa':'Message me on WhatsApp','cta.more':'See the script',
+    'hero.foot':'One-to-one lessons on Zoom or Google Meet · children and adults · explained in German',
     'learn.eyebrow':'Lessons','learn.h2':'What you learn with me',
     'learn.p':'Two paths that work well together: learning to read and write Arabic script, and reciting the Quran with Tajweed.',
     'l1.t':'Arabic reading and writing from zero',
@@ -419,25 +584,35 @@ footer a{color:#cdd8cf;text-decoration:none}
     'l2.t':'Quran recitation with Tajweed',
     'l2.p':'We work on correct pronunciation and the Tajweed rules, verse by verse, at your pace. Also if you can already read but are unsure how you sound.',
     'l3.t':'One to one, clearly explained',
-    'l3.p':'Every lesson is one to one. I explain in German (I speak German at B2 level), and we build Arabic up step by step.',
+    'l3.p':'Every lesson is one to one. I explain in German (I speak German at B2 level) and we build Arabic up step by step.',
+    'letters.eyebrow':'The script','letters.h2':'This is what you learn with me',
+    'letters.p':'First the vowel marks: fatha, kasra and damma give each letter its sound. Then the letters themselves, here with all three vowels, the way we read them in the first lesson.',
+    'plate.title':'Letters with vowel marks',
+    'haraka.a':'Fatha · a','haraka.i':'Kasra · i','haraka.u':'Damma · u',
+    'plate.note':'Example: one letter with fatha (ba), kasra (bi) and damma (bu). We go through the letters the same way, one at a time.',
+    'dots.h3':'And the dots tell the letters apart',
+    'dots.p':'Same shape, one dot more or less, and a different sound. That is why the dots come last with me, once the shapes are secure.',
     'method.eyebrow':'My method','method.h2':'First the vowel marks, then the letters, then the dots',
     'method.p':'Many courses start with the alphabet. I start where reading actually begins: with the marks that give a letter its sound. This is my own approach for beginners.',
     'm1.t':'The vowel marks','m1.p':'Fatha, Kasra and Damma first. You learn how a letter sounds before you write it, which removes a lot of confusion at the start.',
     'm2.t':'The letters','m2.p':'Then the letters with their names and sounds, with plenty of repetition and short reading exercises until they stick.',
-    'm3.t':'The dots','m3.p':'Finally the dots that separate similar letters, such as ب ت ث or ج ح خ. After that you stop mixing them up.',
+    'm3.t':'The dots','m3.p':'Finally the dots that separate similar letters. After that you stop mixing them up.',
     'method.note':'This is my own approach for beginners, not the only one that works. It suits learners who want to read confidently soon and have little time at the start.',
-    'lessons.eyebrow':'How it works','lessons.h2':'How the lessons work',
-    'lessons.p':'Everything online, everything one to one. You need no previous knowledge and no special equipment.',
-    'w1.t':'Online, one to one','w1.p':'We meet on Zoom or Google Meet. A phone or laptop and a stable connection are all you need.',
-    'w2.t':'Your pace, your level','w2.p':'We start where you are, whether you are seeing Arabic script for the first time or already read and want to improve your pronunciation.',
-    'w3.t':'Practice between lessons','w3.p':'After each lesson you get short exercises. Ten minutes a day does more at the beginning than one long session a week.',
-    'w4.t':'Times arranged directly','w4.p':'We find the times together. Just tell me what suits you, even if you live in another time zone.',
+    'steps.eyebrow':'How it works','steps.h2':'What one lesson looks like',
+    'steps.p':'Three steps, every lesson. You need no previous knowledge and no special equipment.',
+    's1.t':'First, where you are','s1.p':'A short talk: what you already know, what your goal is, and how much time you have each week.',
+    's2.t':'Then we read together','s2.p':'I explain in German, we read aloud, and I correct the pronunciation right away, letter by letter.',
+    's3.t':'Then a short practice','s3.p':'You get a small exercise for the week. Ten minutes a day does more at the beginning than one long session.',
+    'steps.note':'We meet on Zoom or Google Meet. A phone or laptop and a stable connection are all you need. We arrange the times directly, even if you live in another time zone.',
+    'demo.eyebrow':'Try it free','demo.h2':'Try it first, then write to me',
+    'demo.p':'I built a small learning game: letters and vowel marks, to listen to and tap, right in the browser. It costs nothing and shows you how my lessons are built.',
+    'demo.note':'Opens in a new tab.','demo.cta':'Open the game',
     'about.h2':'About me',
     'about.p1':'My name is Mohamed Mohy. I am a native Arabic speaker from Cairo, Egypt. I hold Tajweed certificates (DKW).',
     'about.p2':'I have been learning German myself for several years, so I know how it feels to learn a new script from scratch: the marks, the pronunciation, the hesitation at first reading. That is exactly where I meet my students.',
     'about.p3':'I teach children and adults, complete beginners and people coming back to it, and I follow the goal you bring.',
     'fact.1':'Native Arabic speaker, raised in Egypt','fact.2':'I hold Tajweed certificates (DKW).',
-    'fact.3':'German at B2 level','fact.4':'Online one-to-one lessons for children and adults',
+    'fact.3':'German at B2, explanations in German','fact.4':'Online one-to-one lessons for children and adults',
     'forwhom.eyebrow':'Who it is for','forwhom.h2':'Does this fit you?',
     'fw.1':'You live in a German-speaking country and want to learn Arabic or to read the Quran, or you want that for your children.',
     'fw.2':'You can already read but want to learn pronunciation and the Tajweed rules properly.',
@@ -487,5 +662,3 @@ footer a{color:#cdd8cf;text-decoration:none}
 </script>
 </body>
 </html>
-<script async src="/.netlify/scripts/ar" data-netlify-deploy-id="6b15d1170e8fb65056537f2e" data-netlify-site-id="5c0bafca-47ce-48ea-b620-1916d0561f6f" data-agent-runner-id="6b15d0b58703e4c3a00492a1"></script>
-<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="5c0bafca-47ce-48ea-b620-1916d0561f6f" data-app-host="app.netlify.com" data-account-tier="free"></script>
